@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "export_date": "2025-11-09T04:46:06.437891",
+    "version": "2.0",
+    "source": "Bilingual_CV_Analyzer",
+    "language_support": [
+      "fr",
+      "en"
+    ],
+    "detected_language": "fr"
+  },
+  "cv_data": {
+    "nom_complet": "Rémy Bertrand",
+    "intitule_poste": "",
+    "contact": {
+      "telephone": "0485435365",
+      "email": "JosephFavreau@gmail.com",
+      "adresse": "69600 OULLINS Numéro de téléphone"
+    },
+    "profil": "Responsable commercial dynamique avec plus de X années d'",
+    "experiences": [
+      {
+        "poste": "Société ABC",
+        "entreprise": "Ville",
+        "lieu": "Pays",
+        "periode": "janvier 2OXX Présent",
+        "details": [
+          "Diriger une équipe de X représentants des ventes Développer et mettre en œuvre des stratégies de vente pour atteindre et dépasser les objectifs de vente mensuels et annuels"
+        ]
+      },
+      {
+        "poste": "Société XYZ",
+        "entreprise": "Ville",
+        "lieu": "Pays janvier 2OXX",
+        "periode": "Décembre 2OXX",
+        "details": [
+          "Gérer un portefeuille de clients et développer de nouvelles relations commerciales",
+          "Présenter les produits et les services aux clients potentiels Négocier les conditions de vente et conclure des contrats avec succès",
+          "Collaborer avec les équipes internes pour assurer la satisfaction du client et résoudre les problèmes éventuels",
+          "Atteindre et dépasser les objectifs de vente assignés"
+        ]
+      },
+      {
+        "poste": "Société XYZ",
+        "entreprise": "Ville",
+        "lieu": "Pays janvier 2OXX",
+        "periode": "Décembre 20XX",
+        "details": [
+          "Français Anglais (Niveau B2) Gérer un portefeuille de clients et développer de nouvelles relations commerciales",
+          "Présenter les produits et les services aux clients potentiels Négocier les conditions de vente et conclure des contrats avec succès",
+          "Négocier les conditions de vente et conclure des contrats avec succès"
+        ]
+      }
+    ],
+    "formations": [],
+    "competences": [
+      "Gestion des ventes Développement des affaires Négociation commerciale Gestion de comptes clés Leadership et gestion d'équipe Service client Analyse de marché Prévisions de vente Représentant des ventes",
+      "Société XYZ",
+      "Ville",
+      "Pays janvier 2OXX Décembre 2OXX Gérer un portefeuille de clients et développer de nouvelles relations commerciales. Présenter les produits et les services aux clients potentiels Négocier les conditions de vente et conclure des contrats avec succès. Collaborer avec les équipes internes pour assurer la satisfaction du client et résoudre les problèmes éventuels. Atteindre et dépasser les objectifs de vente assignés. Langues Représentant des ventes",
+      "Société XYZ",
+      "Ville",
+      "Pays janvier 2OXX Décembre 20XX Français Anglais (Niveau B2) Gérer un portefeuille de clients et développer de nouvelles relations commerciales. Présenter les produits et les services aux clients potentiels Négocier les conditions de vente et conclure des contrats avec succès. Négocier les conditions de vente et conclure des contrats avec succès. Centre dintérêt Football Course automobile Camping Formation Licence en administration des affaires",
+      "Université XYZ",
+      "Ville",
+      "Pays Année d'obtention"
+    ],
+    "langues": [
+      "Français Anglais (Niveau B2) Gérer un portefeuille de clients et développer de nouvelles relations commerciales. Présenter les produits et les services aux clients potentiels Négocier les conditions de vente et conclure des contrats avec succès. Négocier les conditions de vente et conclure des contrats avec succès. Centre dintérêt Football Course automobile Camping Formation Licence en administration des affaires",
+      "Anglais (Niveau B2) Gérer un portefeuille de clients et développer de nouvelles relations commerciales. Présenter les produits et les services aux clients potentiels Négocier les conditions de vente et conclure des contrats avec succès. Négocier les conditions de vente et conclure des contrats avec succès. Centre dintérêt Football Course automobile Camping Formation Licence en administration des affaires"
+    ],
+    "centres_interet": [
+      "Université XYZ",
+      "Ville",
+      "Pays Année d'obtention"
+    ]
+  }
+}
