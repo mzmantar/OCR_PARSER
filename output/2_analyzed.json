@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "export_date": "2025-11-09T04:27:08.517275",
+    "export_date": "2025-11-11T22:19:48.964914",
     "version": "2.0",
     "source": "Bilingual_CV_Analyzer",
     "language_support": [
@@ -11,7 +11,7 @@
   },
   "cv_data": {
     "nom_complet": "",
-    "intitule_poste": "",
+    "intitule_poste": "Crew",
     "contact": {
       "telephone": "",
       "email": "",
@@ -19,7 +19,14 @@
     },
     "profil": "",
     "experiences": [],
-    "formations": [],
+    "formations": [
+      {
+        "diplome": "Tourism diploma as Tunon International school (2022 to 2024)"
+      },
+      {
+        "diplome": "Driving licence"
+      }
+    ],
     "competences": [],
     "langues": [],
     "centres_interet": []

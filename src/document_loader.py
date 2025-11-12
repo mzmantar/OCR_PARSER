@@ -8,16 +8,23 @@ import io
 
 class CVDocumentLoader:
     def __init__(self):
-        self.supported_formats = ['.pdf', '.jpg', '.jpeg', '.png']
+        self.supported_formats = ['.pdf', '.jpg', '.jpeg', '.png', '.tiff', '.bmp']
     
     def load_document(self, file_path):
         """
         Charge un document CV et le convertit en images
         """
-        if file_path.lower().endswith('.pdf'):
+        if not os.path.exists(file_path):
+            raise FileNotFoundError(f"Fichier introuvable: {file_path}")
+            
+        file_ext = os.path.splitext(file_path)[1].lower()
+        
+        if file_ext == '.pdf':
             return self._pdf_to_images(file_path)
-        else:
+        elif file_ext in ['.jpg', '.jpeg', '.png', '.tiff', '.bmp']:
             return self._load_image(file_path)
+        else:
+            raise ValueError(f"Format non supporté: {file_ext}. Formats supportés: {self.supported_formats}")
     
     def _pdf_to_images(self, pdf_path):
         """
@@ -47,10 +54,22 @@ class CVDocumentLoader:
     
     def _load_image(self, image_path):
         """
-        Charge une image unique
+        Charge une image unique avec gestion des formats différents
         """
         try:
             image = Image.open(image_path)
+            
+            # Conversion en RGB si nécessaire (pour PNG avec alpha)
+            if image.mode in ('RGBA', 'LA', 'P'):
+                # Créer un fond blanc pour les images avec transparence
+                background = Image.new('RGB', image.size, (255, 255, 255))
+                if image.mode == 'P':
+                    image = image.convert('RGBA')
+                background.paste(image, mask=image.split()[-1] if image.mode == 'RGBA' else None)
+                image = background
+            elif image.mode != 'RGB':
+                image = image.convert('RGB')
+                
             return [image]
         except Exception as e:
-            raise Exception(f"Erreur chargement image: {str(e)}")
+            raise Exception(f"Erreur chargement image {image_path}: {str(e)}")

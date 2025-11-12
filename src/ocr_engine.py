@@ -1,5 +1,6 @@
 """
 Module d'interface avec EasyOCR pour CV multilingues (FR + EN)
+Version compatible avec l'ancien et le nouveau code
 """
 import easyocr
 import cv2
@@ -92,13 +93,17 @@ class MultilingualOCREngine:
     def extract_text_with_language(self, image) -> Dict:
         """
         Extrait le texte et détecte la langue
+        Compatible avec l'ancien et le nouveau code
         """
         results = self.extract_text(image)
         full_text = ' '.join([r['text'] for r in results])
         language_info = self.detect_language(full_text)
         
+        # Retourner avec tous les champs pour compatibilité
         return {
             'ocr_results': results,
             'language_info': language_info,
-            'full_text': full_text
+            'full_text': full_text,
+            'total_words': len(full_text.split()),  # Ajouté pour nouveau code
+            'total_blocks': len(results)  # Ajouté pour nouveau code
         }
